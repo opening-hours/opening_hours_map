@@ -25,7 +25,8 @@ window.reverseGeocodeLocation = function(lat, lon, on_success, on_error) {
         format: 'json',
         lat: String(lat),
         lon: String(lon),
-        zoom: '5',
+        // High zoom so addressdetails includes county/ISO3166-2 fields needed for sub-state holiday rules (e.g. FR departments).
+        zoom: '18',
         addressdetails: '1',
         email: 'ypid@posteo.net',
     });

@@ -117,6 +117,10 @@ npm test
 
 <!-- }}} -->
 
+## License
+
+GPL-3.0-or-later - see [LICENSE](LICENSE) file for details.
+
 [ol-lib]: https://openlayers.org/
 [oh-lib]: https://github.com/opening-hours/opening_hours.js
 [examples]: http://www.netzwolf.info/kartografie/openlayers/
